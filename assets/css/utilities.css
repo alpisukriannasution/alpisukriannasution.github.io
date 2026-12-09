@@ -1,0 +1,31 @@
+/* utilities.css — pembantu kecil */
+.asn-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+.asn-mt-s { margin-top: var(--asn-space-s); }
+.asn-mt-l { margin-top: var(--asn-space-l); }
+.asn-mt-xl { margin-top: var(--asn-space-xl); }
+.asn-mt-2xl { margin-top: var(--asn-space-2xl); }
+
+@keyframes asn-reveal {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.asn-reveal { animation: asn-reveal 200ms var(--asn-ease-in) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
