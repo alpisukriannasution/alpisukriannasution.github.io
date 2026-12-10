@@ -1,0 +1,116 @@
+/* ASN Project — halaman "Segera hadir". Satu file, tema terang, minimalis. */
+@font-face {
+  font-family: "Manrope";
+  src: url("../fonts/Manrope-Variable.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+:root {
+  --bg: #F2F3F5;
+  --surface: #FCFCFD;
+  --text: #1C1D21;
+  --text-2: #52555D;
+  --text-3: #686B74;
+  --border: #D5D7DD;
+  --accent: #3B3F52;
+  --accent-soft: #DDE0EC;
+  --focus: #5A5F78;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  padding: 24px;
+  background:
+    radial-gradient(60rem 40rem at 50% -10%, #FFFFFF 0%, rgb(255 255 255 / 0) 70%),
+    var(--bg);
+  color: var(--text);
+  font-family: "Manrope", system-ui, Roboto, sans-serif;
+  line-height: 1.65;
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  align-self: center;
+  justify-self: center;
+  width: 100%;
+  max-width: 480px;
+  text-align: center;
+  animation: rise 600ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+.logo {
+  display: block;
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 32px;
+  border-radius: 20px;
+  box-shadow: 0 1px 2px rgb(28 29 33 / 0.06), 0 12px 32px rgb(28 29 33 / 0.08);
+}
+
+.chip {
+  display: inline-block;
+  padding: 4px 14px;
+  margin-bottom: 20px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.25rem, 1.8rem + 2.2vw, 3rem);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+p { margin: 0; }
+
+.lead {
+  margin-top: 16px;
+  color: var(--text-2);
+  font-size: 1.0625rem;
+}
+
+.link {
+  display: inline-block;
+  margin-top: 32px;
+  padding: 12px 24px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  text-decoration: none;
+  transition: border-color 150ms, background-color 150ms;
+}
+.link:hover { border-color: #BFC2CA; background: #FFFFFF; }
+
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+
+footer {
+  padding-top: 24px;
+  text-align: center;
+  color: var(--text-3);
+  font-size: 0.8125rem;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  main { animation: none; }
+  .link { transition: none; }
+}
