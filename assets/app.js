@@ -65,7 +65,7 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape")menu(false)}
 function route(){var h=(location.hash||"#profil").slice(1);if(!P.some(function(p){return p[0]===h}))h="profil";
 $(".pg").forEach(function(s){s.classList.toggle("on",s.id==="p-"+h)});
 $("[data-n]").forEach(function(a){a.toggleAttribute("aria-current",a.dataset.n===h);if(a.dataset.n===h)a.setAttribute("aria-current","page")});
-var t=P.filter(function(p){return p[0]===h})[0][1];document.title=h==="profil"?"Alpi Sukrian Nasution — Creative Communicator":t+" · Alpi Sukrian Nasution";menu(false);window.scrollTo(0,0)}
+var t=P.filter(function(p){return p[0]===h})[0][1];document.title=h==="profil"?"Alpi Sukrian Nasution — Creative Communicator di Medan":t+" · Alpi Sukrian Nasution";menu(false);window.scrollTo(0,0)}
 addEventListener("hashchange",route);route();
 var R=document.documentElement;try{var s=localStorage.getItem("theme");if(s)R.setAttribute("data-theme",s)}catch(e){}
 $("[data-theme-toggle]").forEach(function(b){b.onclick=function(){var d=R.getAttribute("data-theme")?R.getAttribute("data-theme")==="dark":matchMedia("(prefers-color-scheme:dark)").matches;var n=d?"light":"dark";var go=function(){R.setAttribute("data-theme",n)};if(document.startViewTransition&&!matchMedia("(prefers-reduced-motion:reduce)").matches)document.startViewTransition(go);else go();try{localStorage.setItem("theme",n)}catch(e){}}});
