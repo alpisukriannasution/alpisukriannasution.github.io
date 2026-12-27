@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="0" x2="56" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2A2E3D"/>
+      <stop offset=".55" stop-color="#1E222A"/>
+      <stop offset="1" stop-color="#14161B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="18" cy="10" r="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#AEB5E0" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#AEB5E0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#AEB5E0" stop-opacity=".6"/>
+      <stop offset=".5" stop-color="#AEB5E0" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#AEB5E0" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="10" y1="17" x2="54" y2="47" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ECEDF1"/>
+      <stop offset="1" stop-color="#AEB5E0"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect width="64" height="64" rx="14" fill="url(#glow)"/>
+  <rect x=".75" y=".75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="url(#rim)" stroke-width="1.5"/>
+  <path fill="url(#ink)" d="M21.93 17.62Q24.88 17.62 27.11 18.82Q29.34 20.02 30.55 21.98V18.02H39.12V45.98H30.55V42.02Q29.29 43.98 27.06 45.18Q24.83 46.38 21.88 46.38Q18.47 46.38 15.66 44.6Q12.86 42.82 11.23 39.54Q9.6 36.26 9.6 31.95Q9.6 27.64 11.23 24.38Q12.86 21.13 15.66 19.37Q18.47 17.62 21.93 17.62ZM24.43 25.08Q21.88 25.08 20.1 26.91Q18.32 28.74 18.32 31.95Q18.32 35.16 20.1 37.04Q21.88 38.92 24.43 38.92Q26.99 38.92 28.77 37.06Q30.55 35.21 30.55 32Q30.55 28.79 28.77 26.94Q26.99 25.08 24.43 25.08ZM44.23 41.77Q44.23 39.77 45.66 38.41Q47.08 37.06 49.34 37.06Q51.54 37.06 52.97 38.41Q54.4 39.77 54.4 41.77Q54.4 43.73 52.97 45.05Q51.54 46.38 49.34 46.38Q47.08 46.38 45.66 45.05Q44.23 43.73 44.23 41.77Z"/>
+</svg>
